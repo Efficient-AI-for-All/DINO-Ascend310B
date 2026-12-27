@@ -1,0 +1,17 @@
+# DINO environment (conda env: dino)
+torch==2.6.0
+torchvision==0.21.0
+numpy<2
+scipy
+addict
+yapf
+termcolor
+onnx
+onnxruntime
+onnxsim
+pycocotools
+opencv-python-headless
+pillow
+timm
+ninja
+tqdm

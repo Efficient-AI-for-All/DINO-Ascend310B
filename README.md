@@ -2,8 +2,6 @@
 
 本仓库是 [IDEA-Research/DINO](https://github.com/IDEA-Research/DINO) 检测模型在 Atlas / Ascend 310B 上的部署案例。
 
-当前优化方法是 **F-MSDA（多尺度可变形注意力融合）**。权重统一使用官方 **36 epoch** checkpoint。导出脚本限定为横图 `832×1344` 和竖图 `1344×832`。
-
 ## 关键技术
 
 - 多尺度可变形注意力融合算子方案（F-MSDA）

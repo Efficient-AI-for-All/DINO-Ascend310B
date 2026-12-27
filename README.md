@@ -52,8 +52,8 @@ epoch36 checkpoint
 
 | 模型 | 配置 | 权重 | 当前状态 |
 | --- | --- | --- | --- |
-| DINO-4scale R50 | `config/DINO/DINO_4scale.py` | `checkpoint0033_4scale.pth` | 按官方短边 800 / 最长边 1333 与两份静态 OM 部署，已测速 |
-| DINO-4scale Swin-L | `config/DINO/DINO_4scale_swin.py` | `checkpoint0029_4scale_swin.pth` | 按官方短边 800 / 最长边 1333 与两份静态 OM 部署，已测速 |
+| DINO-4scale R50 | `config/DINO/DINO_4scale.py` | `checkpoint0033_4scale.pth` | 按官方短边 800 / 最长边 1333 与两份静态 OM 部署，已测速，已测精度 |
+| DINO-4scale Swin-L | `config/DINO/DINO_4scale_swin.py` | `checkpoint0029_4scale_swin.pth` | 按官方短边 800 / 最长边 1333 与两份静态 OM 部署，已测速，已测精度 |
 | DINO-5scale R50 | `config/DINO/DINO_5scale.py` | `checkpoint0031_5scale.pth` | 按官方短边 800 / 最长边 1333 与两份静态 OM 部署，已测速 |
 | DINO-5scale Swin-L | `config/DINO/DINO_5scale_swin.py` | `checkpoint0027_5scale_swin.pth` | 按官方短边 800 / 最长边 1333 与两份静态 OM 部署，已测速 |
 
